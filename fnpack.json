@@ -386,27 +386,6 @@
         }
       }
     },
-    "qRubiks": {
-      "display_name": "蓝牙魔方",
-      "desc": "连接奇异蓝牙魔方的demo，注意要用https连接才有效果。",
-      "platform": ["all"],
-      "categories": ["游戏地带"],
-      "icon_url": "./qRubiks/ICON.PNG",
-      "run_as": "package",
-      "install_type": "",
-      "is_docker": false,
-      "releases": {
-        "1.0.0": {
-          "packages": {
-            "all": {
-              "download_url": "./qRubiks/qRubiks.fpk",
-              "sha256":"06cda8dc5611532d06c65560684889a885141f076ae720b8269dbfabd40c3750",
-              "size": 250756
-            }
-          }
-        }
-      }
-    },
 
     "greaterwms": {
       "display_name": "GreaterWMS",
@@ -683,7 +662,33 @@
           }
         }
       }
+    },
+    "coder": {
+      "display_name": "VScode 原生版",
+      "desc": "适配飞牛统一网关的原生root版本， 采用Systemd挂载coder-server服务，可本地化终端/远程开发/编译源码等。",
+      "platform": [
+        "x86"
+      ],
+      "categories": ["编程开发"],
+      "icon_url": "./coder/ICON.PNG",
+      "readme_url": "./coder/README.md",
+      "run_as": "root",
+      "install_type": "",
+      "is_docker": false,
+      "releases": {
+        "1.149.0": {
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/ctllo-bit/VScode-Fnos/releases/download/1.149.0/Vscode-amd64.fpk",
+              "sha256":"a2219d11a0b56654ea63012366ce6797a3a881a5dfb5b40cbe98e15438b479a4",
+              "size": 192288857
+            }
+          }
+        }
+      }
     }
+
+    
 
 
  }
