@@ -686,9 +686,39 @@
           }
         }
       }
+    },
+    "luosimoying": {
+      "display_name": "罗斯魔影",
+      "desc": "休闲消除类小游戏，以魔法和远古世界为背景的，玩家通过连接相同元素发动魔法攻击来击败魔影怪、挑战关卡。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": ["游戏地带"],
+      "icon_url": "./luosimoying/ICON.PNG",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "releases": {
+        "1.0.0": {
+          "packages": {
+            "x86": {
+              "download_url": "./luosimoying/fpk/luosimoying-amd64.fpk",
+              "sha256":"d4232722c21648b1ff4a61b95c3db2ec954033e4546366718002d6fe4b9d854e",
+              "size": 9272452
+            },
+            "arm": {
+              "download_url": "./luosimoying/fpk/luosimoying-arm64.fpk",
+              "sha256":"8460028e4efc4d0a5e9f0e318aca923743303470478e7b9a863ef964733c93f5",
+              "size": 8853738
+            }
+          }
+        }
+      }
     }
 
-    
+
+
 
 
  }
